@@ -1,6 +1,9 @@
 assets-src/
 .next/
+.vercel/
 node_modules/
 wellness-club-audit.html
 *.log
 *.tsbuildinfo
+.env*
+!.env.example
