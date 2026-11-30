@@ -1,0 +1,6 @@
+assets-src/
+.next/
+node_modules/
+wellness-club-audit.html
+*.log
+*.tsbuildinfo

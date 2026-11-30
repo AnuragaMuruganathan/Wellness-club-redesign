@@ -1,0 +1,9 @@
+node_modules/
+.next/
+assets-src/
+out/
+*.log
+*.tsbuildinfo
+.DS_Store
+.env*
+!.env.example

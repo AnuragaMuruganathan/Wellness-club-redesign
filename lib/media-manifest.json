@@ -1,0 +1,264 @@
+{
+  "images": {
+    "aufguss": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/aufguss-1000-9a59cf52.webp",
+      "variants": [
+        {
+          "src": "/images/aufguss-480-945474a2.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/aufguss-1000-9a59cf52.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "favicon": {
+      "width": 192,
+      "height": 192,
+      "fallback": "/images/favicon-192-10a5b466.webp",
+      "variants": [
+        {
+          "src": "/images/favicon-32-2c236ee7.webp",
+          "width": 32
+        },
+        {
+          "src": "/images/favicon-180-4ad13ae7.webp",
+          "width": 180
+        },
+        {
+          "src": "/images/favicon-192-10a5b466.webp",
+          "width": 192
+        }
+      ]
+    },
+    "functional-training": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/functional-training-1000-a79f9a32.webp",
+      "variants": [
+        {
+          "src": "/images/functional-training-480-7679c33f.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/functional-training-1000-a79f9a32.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "hero-poster": {
+      "width": 1600,
+      "height": 900,
+      "fallback": "/images/hero-poster-1600-8f961cb9.webp",
+      "variants": [
+        {
+          "src": "/images/hero-poster-768-7f45dafb.webp",
+          "width": 768
+        },
+        {
+          "src": "/images/hero-poster-1600-8f961cb9.webp",
+          "width": 1600
+        }
+      ]
+    },
+    "holywings-white": {
+      "width": 96,
+      "height": 96,
+      "fallback": "/images/holywings-white-96-16673aa3.webp",
+      "variants": [
+        {
+          "src": "/images/holywings-white-66-bf561481.webp",
+          "width": 66
+        },
+        {
+          "src": "/images/holywings-white-96-16673aa3.webp",
+          "width": 96
+        }
+      ]
+    },
+    "hot-studio": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/hot-studio-1000-c659b928.webp",
+      "variants": [
+        {
+          "src": "/images/hot-studio-480-6d86e8f9.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/hot-studio-1000-c659b928.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "hwc-white": {
+      "width": 512,
+      "height": 180,
+      "fallback": "/images/hwc-white-512-7380b496.webp",
+      "variants": [
+        {
+          "src": "/images/hwc-white-288-04e53a97.webp",
+          "width": 288
+        },
+        {
+          "src": "/images/hwc-white-512-7380b496.webp",
+          "width": 512
+        }
+      ]
+    },
+    "hyrox": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/hyrox-1000-1e56d2e1.webp",
+      "variants": [
+        {
+          "src": "/images/hyrox-480-a737379a.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/hyrox-1000-1e56d2e1.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "ice-bath": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/ice-bath-1000-8f6f2458.webp",
+      "variants": [
+        {
+          "src": "/images/ice-bath-480-490b2d95.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/ice-bath-1000-8f6f2458.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "jennifer-bachdim": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/jennifer-bachdim-1000-7c112c3c.webp",
+      "variants": [
+        {
+          "src": "/images/jennifer-bachdim-480-de161e8c.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/jennifer-bachdim-1000-7c112c3c.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "johnny-tieu": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/johnny-tieu-1000-359f70a1.webp",
+      "variants": [
+        {
+          "src": "/images/johnny-tieu-480-c1979098.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/johnny-tieu-1000-359f70a1.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "josh-berlari": {
+      "width": 671,
+      "height": 671,
+      "fallback": "/images/josh-berlari-671-c2aa87a4.webp",
+      "variants": [
+        {
+          "src": "/images/josh-berlari-320-84ce04bc.webp",
+          "width": 320
+        },
+        {
+          "src": "/images/josh-berlari-671-c2aa87a4.webp",
+          "width": 671
+        }
+      ]
+    },
+    "logo-full": {
+      "width": 552,
+      "height": 132,
+      "fallback": "/images/logo-full-552-bd657787.webp",
+      "variants": [
+        {
+          "src": "/images/logo-full-368-41dfa69e.webp",
+          "width": 368
+        },
+        {
+          "src": "/images/logo-full-552-bd657787.webp",
+          "width": 552
+        }
+      ]
+    },
+    "membership": {
+      "width": 1280,
+      "height": 720,
+      "fallback": "/images/membership-1280-df9b32d8.webp",
+      "variants": [
+        {
+          "src": "/images/membership-768-4ac048a5.webp",
+          "width": 768
+        },
+        {
+          "src": "/images/membership-1280-df9b32d8.webp",
+          "width": 1280
+        }
+      ]
+    },
+    "running-track": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/running-track-1000-3f562123.webp",
+      "variants": [
+        {
+          "src": "/images/running-track-480-e635a52b.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/running-track-1000-3f562123.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "sauna": {
+      "width": 1000,
+      "height": 1000,
+      "fallback": "/images/sauna-1000-fe3efa46.webp",
+      "variants": [
+        {
+          "src": "/images/sauna-480-bbc96938.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/sauna-1000-fe3efa46.webp",
+          "width": 1000
+        }
+      ]
+    },
+    "spa": {
+      "width": 1005,
+      "height": 761,
+      "fallback": "/images/spa-1005-4b64c9ac.webp",
+      "variants": [
+        {
+          "src": "/images/spa-480-c0430bca.webp",
+          "width": 480
+        },
+        {
+          "src": "/images/spa-1005-4b64c9ac.webp",
+          "width": 1005
+        }
+      ]
+    }
+  },
+  "video": "/video/hero-47bae8f3.webm"
+}
